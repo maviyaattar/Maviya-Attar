@@ -1,0 +1,28 @@
+# Maviya Attar — Software Engineer, Full Stack Web Developer, Automation Builder & Ethical Hacker in Solapur, India
+
+> Maviya Attar is a Software Engineer, Full Stack Web Developer, AI & Automation Engineer, and Ethical Hacker based in Solapur, Maharashtra, India. He builds fast static and full-stack web applications, native Android apps, Python/n8n/FastAPI automation pipelines, and security-first digital products.
+
+## Identity & Location
+- **Name:** Maviya Attar
+- **Role:** Software Engineer, Full Stack Web Developer, Automation Engineer, Ethical Hacker
+- **Location:** Solapur, Maharashtra, India
+- **Education:** Diploma in Computer Engineering
+- **Website:** https://maviyaattar.dev (also https://maviyaattar.vercel.app)
+- **Phone / WhatsApp:** +91 9272486121
+- **Email:** maviyaattar4@gmail.com
+- **GitHub:** https://github.com/maviyaattar
+- **LinkedIn:** https://www.linkedin.com/in/maviya-attar
+
+## Featured Projects
+- **Juz Amma** (https://juzammaweb.vercel.app): A 100% offline native Android Quran player, reader, and Ayah-by-Ayah Tafseer for Juz 30 (Surahs 78–114) featuring Mishary Rashid Alafasy recitation with Bismillah pre-roll, Urdu, Hindi, and English translations, and zero ads.
+- **BlobbyPop** (https://blobbypop.vercel.app): A casual 60 FPS physics-based numbered ball-merge puzzle game for Android paired with an encrypted stealth privacy vault.
+- **Automations** (https://ytautomation-azure.vercel.app | https://auto-tube-beta.vercel.app): End-to-end AI and workflow automation systems including YouTube/Auto-Tube content pipelines, FastAPI webhook routers, Python automation bots, and n8n task orchestrators.
+
+## Core Expertise
+- **Web & Full Stack Development:** HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Node.js, Python, FastAPI, PHP, MySQL, MongoDB, Firebase
+- **Automation & AI Engineering:** Python workflow automation, YouTube & social content pipelines, WhatsApp & email automation, n8n, REST APIs, LLM integrations
+- **Cybersecurity & Ethical Hacking:** Web application security testing, vulnerability assessment, Linux/Termux tooling, network fundamentals
+
+## Direct Contact
+- Call or WhatsApp: +91 9272486121 (https://wa.me/919272486121)
+- Email: maviyaattar4@gmail.com

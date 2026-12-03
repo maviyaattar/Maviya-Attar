@@ -1,309 +1,136 @@
-/*=============== CHANGE BACKGROUND HEADER ===============*/
-function scrollHeader() {
-  const header = document.getElementById("header");
-  // When the scroll is greater than 50 viewport height, add the scroll-header class to the header tag
-  if (this.scrollY >= 50) header.classList.add("scroll-header");
-  else header.classList.remove("scroll-header");
-}
-window.addEventListener("scroll", scrollHeader);
+/*=============== THEME TOGGLE ===============*/
+(function () {
+  const themeButton = document.getElementById("theme-button");
+  const lightTheme = "light-theme";
 
-/*=============== SERVICES MODAL ===============*/
-// Get the modal
-const modalViews = document.querySelectorAll(".services__modal"),
-  modalBtns = document.querySelectorAll(".services__button"),
-  modalClose = document.querySelectorAll(".services__modal-close");
+  function applyTheme(theme) {
+    const isLight = theme === "light";
+    document.body.classList.toggle(lightTheme, isLight);
+    if (themeButton) {
+      const icon = themeButton.querySelector("i");
+      if (icon) {
+        icon.className = isLight ? "bx bx-moon" : "bx bx-sun";
+      }
+      themeButton.setAttribute(
+        "aria-label",
+        isLight ? "Switch to dark theme" : "Switch to light theme"
+      );
+    }
+  }
 
-// When the user clicks on the button, open the modal
-let modal = function (modalClick) {
-  modalViews[modalClick].classList.add("active-modal");
-};
+  const savedTheme = localStorage.getItem("selected-theme");
+  if (savedTheme) {
+    applyTheme(savedTheme);
+  }
 
-modalBtns.forEach((mb, i) => {
-  mb.addEventListener("click", () => {
-    modal(i);
-  });
-});
+  if (themeButton) {
+    themeButton.addEventListener("click", () => {
+      const nextTheme = document.body.classList.contains(lightTheme)
+        ? "dark"
+        : "light";
+      applyTheme(nextTheme);
+      localStorage.setItem("selected-theme", nextTheme);
+    });
+  }
+})();
 
-modalClose.forEach((mc) => {
-  mc.addEventListener("click", () => {
-    modalViews.forEach((mv) => {
-      mv.classList.remove("active-modal");
+/*=============== ACTIVE NAV LINK ON SCROLL ===============*/
+(function () {
+  const sections = document.querySelectorAll("section[id]");
+  const navLinks = document.querySelectorAll(".nav__link, .mobile-nav__link");
+
+  if (!sections.length || !navLinks.length) return;
+
+  function onScroll() {
+    const scrollY = window.scrollY + 120;
+    let currentId = "";
+
+    sections.forEach((section) => {
+      const top = section.offsetTop;
+      const height = section.offsetHeight;
+      if (scrollY >= top && scrollY < top + height) {
+        currentId = section.getAttribute("id");
+      }
+    });
+
+    navLinks.forEach((link) => {
+      const href = link.getAttribute("href");
+      if (!href || !href.startsWith("#")) return;
+      link.classList.toggle("active-link", href === `#${currentId}`);
+    });
+  }
+
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+})();
+
+/*=============== PROJECT CATEGORY FILTER ===============*/
+(function () {
+  const filterBtns = document.querySelectorAll(".work__filter-btn");
+  const cards = document.querySelectorAll(".project-card[data-category]");
+
+  if (!filterBtns.length || !cards.length) return;
+
+  filterBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const filter = btn.getAttribute("data-filter");
+      filterBtns.forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+
+      cards.forEach((card) => {
+        const categories = (card.getAttribute("data-category") || "").split(" ");
+        const show = filter === "all" || categories.includes(filter);
+        card.classList.toggle("hidden", !show);
+      });
     });
   });
-});
+})();
 
-/*=============== MIXITUP FILTER PORTFOLIO ===============*/
+/*=============== 100% STATIC CONTACT HANDLER (NO BACKEND) ===============*/
+(function () {
+  const form = document.getElementById("contactForm");
+  const emailBtn = document.getElementById("sendEmailBtn");
+  const toast = document.getElementById("contactToast");
 
-let mixer = mixitup(".work__container", {
-  selectors: {
-    target: ".work__card",
-  },
-  animation: {
-    duration: 300,
-  },
-});
+  if (!form) return;
 
-/* Link active work */
-const workLinks = document.querySelectorAll(".work__item");
+  function showToast(message) {
+    if (!toast) return;
+    toast.textContent = message;
+    toast.classList.add("show");
+    setTimeout(() => toast.classList.remove("show"), 3200);
+  }
 
-function activeWork(workLink) {
-  workLinks.forEach((wl) => {
-    wl.classList.remove("active-work");
+  function getPayload() {
+    const name = document.getElementById("contactName").value.trim();
+    const email = document.getElementById("contactEmail").value.trim();
+    const message = document.getElementById("contactMessage").value.trim();
+    return { name, email, message };
+  }
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const { name, email, message } = getPayload();
+    const text = `Hi Maviya, I'm ${name} (${email}).\n\n${message}`;
+    const waUrl = `https://wa.me/919272486121?text=${encodeURIComponent(text)}`;
+    window.open(waUrl, "_blank", "noopener,noreferrer");
+    showToast("Opening WhatsApp with your message.");
+    form.reset();
   });
-  workLink.classList.add("active-work");
-}
 
-workLinks.forEach((wl) => {
-  wl.addEventListener("click", () => {
-    activeWork(wl);
-  });
-});
-
-/*=============== SWIPER TESTIMONIAL ===============*/
-
-let swiperTestimonial = new Swiper(".testimonial__container", {
-  spaceBetween: 24,
-  loop: true,
-  grabCursor: true,
-
-  pagination: {
-    el: ".swiper-pagination",
-    clickable: true,
-  },
-
-  breakpoints: {
-    576: {
-      slidesPerView: 2,
-    },
-    768: {
-      slidesPerView: 2,
-      spaceBetween: 48,
-    },
-  },
-});
-
-/*=============== SCROLL SECTIONS ACTIVE LINK ===============*/
-
-const sections = document.querySelectorAll("section[id]");
-
-function scrollActive() {
-  const scrollY = window.pageYOffset;
-
-  sections.forEach((current) => {
-    const sectionHeight = current.offsetHeight,
-      sectionTop = current.offsetTop - 58,
-      sectionId = current.getAttribute("id");
-
-    if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-      document
-        .querySelector(".nav__menu a[href*=" + sectionId + "]")
-        .classList.add("active-link");
-    } else {
-      document
-        .querySelector(".nav__menu a[href*=" + sectionId + "]")
-        .classList.remove("active-link");
-    }
-  });
-}
-window.addEventListener("scroll", scrollActive);
-
-/*=============== LIGHT DARK THEME ===============*/
-const themeButton = document.getElementById("theme-button");
-const lightTheme = "light-theme";
-const iconTheme = "bx-sun";
-
-// Previously selected topic (if user selected)
-const selectedTheme = localStorage.getItem("selected-theme");
-const selectedIcon = localStorage.getItem("selected-icon");
-
-// We obtain the current theme that the interface has by validating the light-theme class
-const getCurrentTheme = () =>
-  document.body.classList.contains(lightTheme) ? "dark" : "light";
-const getCurrentIcon = () =>
-  themeButton.classList.contains(iconTheme) ? "bx bx-moon" : "bx bx-sun";
-
-// We validate if the user previously chose a topic
-if (selectedTheme) {
-  // If the validation is fulfilled, we ask what the issue was to know if we activated or deactivated the light
-  document.body.classList[selectedTheme === "dark" ? "add" : "remove"](
-    lightTheme
-  );
-  themeButton.classList[selectedIcon === "bx bx-moon" ? "add" : "remove"](
-    iconTheme
-  );
-}
-
-// Activate / deactivate the theme manually with the button
-themeButton.addEventListener("click", () => {
-  // Add or remove the light / icon theme
-  document.body.classList.toggle(lightTheme);
-  themeButton.classList.toggle(iconTheme);
-  // We save the theme and the current icon that the user chose
-  localStorage.setItem("selected-theme", getCurrentTheme());
-  localStorage.setItem("selected-icon", getCurrentIcon());
-});
-
-/*=============== SCROLL REVEAL ANIMATION ===============*/
-const sr = ScrollReveal({
-  origin: "top",
-  distance: "60px",
-  duration: 1200,
-  delay: 200,
-  reset: false,
-  mobile: true,
-  opacity: 0,
-  easing: 'cubic-bezier(0.5, 0, 0, 1)',
-});
-
-// Navbar reveal
-sr.reveal(`.nav__menu`, {
-  delay: 100,
-  scale: 0.95,
-  origin: "bottom",
-  distance: "100px",
-  duration: 1000,
-});
-
-// Home section reveals
-sr.reveal(`.home__data`, {
-  origin: "left",
-  distance: "80px",
-});
-
-sr.reveal(`.home__handle`, {
-  delay: 300,
-  origin: "bottom",
-  scale: 0.9,
-});
-
-sr.reveal(`.home__social`, {
-  delay: 400,
-  origin: "left",
-  distance: "50px",
-  interval: 100,
-});
-
-sr.reveal(`.home__scroll`, {
-  delay: 500,
-  origin: "bottom",
-  distance: "50px",
-});
-
-// About section reveals
-sr.reveal(`.section__subtitle`, {
-  origin: "top",
-  distance: "30px",
-  duration: 800,
-});
-
-sr.reveal(`.section__title`, {
-  origin: "top",
-  distance: "30px",
-  duration: 800,
-  delay: 100,
-});
-
-sr.reveal(`.about__img`, {
-  delay: 200,
-  origin: "left",
-  scale: 0.9,
-  distance: "50px",
-});
-
-sr.reveal(`.about__box`, {
-  origin: "bottom",
-  distance: "30px",
-  interval: 150,
-  delay: 300,
-});
-
-sr.reveal(`.about__description`, {
-  origin: "right",
-  distance: "50px",
-  delay: 400,
-});
-
-sr.reveal(`.about__button-contact`, {
-  origin: "bottom",
-  distance: "30px",
-  delay: 500,
-});
-
-// Skills section reveals
-sr.reveal(`.skills__content`, {
-  origin: "bottom",
-  distance: "50px",
-  interval: 200,
-});
-
-// Services section reveals
-sr.reveal(`.services__card`, {
-  origin: "bottom",
-  distance: "50px",
-  interval: 200,
-});
-
-// Work section reveals
-sr.reveal(`.work__filters`, {
-  origin: "top",
-  distance: "30px",
-});
-
-sr.reveal(`.work__card`, {
-  origin: "bottom",
-  distance: "50px",
-  interval: 150,
-  delay: 200,
-});
-
-// Contact section reveals
-sr.reveal(`.contact__card`, {
-  origin: "bottom",
-  distance: "40px",
-  interval: 150,
-});
-
-sr.reveal(`.contact__form-div`, {
-  origin: "right",
-  distance: "50px",
-  interval: 100,
-  delay: 200,
-});
-
-// Ameer AI Agent section reveals
-sr.reveal(`.ameer__card`, {
-  origin: "bottom",
-  distance: "60px",
-  scale: 0.9,
-  duration: 1000,
-});
-
-sr.reveal(`.ameer__card-header`, {
-  origin: "top",
-  distance: "30px",
-  delay: 300,
-});
-
-sr.reveal(`.ameer__description`, {
-  origin: "left",
-  distance: "40px",
-  delay: 400,
-});
-
-sr.reveal(`.ameer__links`, {
-  origin: "bottom",
-  distance: "40px",
-  delay: 500,
-});
-
-sr.reveal(`.ameer__query`, {
-  origin: "bottom",
-  distance: "40px",
-  delay: 600,
-});
-
-// Footer reveal
-sr.reveal(`.footer__container`, {
-  origin: "bottom",
-  distance: "50px",
-});
+  if (emailBtn) {
+    emailBtn.addEventListener("click", () => {
+      const { name, email, message } = getPayload();
+      if (!name || !message) {
+        showToast("Please enter your name and message first.");
+        return;
+      }
+      const subject = `Portfolio Inquiry from ${name}`;
+      const body = `Name: ${name}\nEmail: ${email || "Not provided"}\n\n${message}`;
+      window.location.href = `mailto:maviyaattar4@gmail.com?subject=${encodeURIComponent(
+        subject
+      )}&body=${encodeURIComponent(body)}`;
+      showToast("Opening your email client.");
+    });
+  }
+})();
