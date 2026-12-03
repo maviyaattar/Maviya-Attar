@@ -20,5 +20,5 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://maviyaattar.vercel.app/sitemap.xml
-# LLM Context: https://maviyaattar.vercel.app/llms.txt
+Sitemap: https://maviyaattar.dev/sitemap.xml
+# LLM Context: https://maviyaattar.dev/llms.txt

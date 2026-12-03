@@ -1,611 +1,1115 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!--=============== FAVICON ===============-->
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/animeicon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicons/animeicon.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicons/animeicon.png">
+<link rel="manifest" href="assets/favicons/site.webmanifest">
+<link rel="mask-icon" href="assets/favicons/animeicon.png" color="#5bbad5">
+<link rel="shortcut icon" href="assets/favicons/animeicon.png">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="msapplication-config" content="assets/favicons/browserconfig.xml">
+<meta name="theme-color" content="#a789d4">
 
-  <!--=============== PRIMARY SEO ===============-->
-  <title>Maviya Attar — Best Software Engineer, Web Developer &amp; Ethical Hacker in Solapur</title>
-  <meta name="description" content="Maviya Attar is a Software Engineer, Full Stack Web Developer, AI &amp; Automation Engineer, and Ethical Hacker in Solapur, Maharashtra, India. Creator of Juz Amma, BlobbyPop, and production automation pipelines.">
-  <meta name="keywords" content="Maviya Attar, Best Software Engineer in Solapur, Best Web Developer in Solapur, Ethical Hacker in Solapur, Hacker in Solapur, Full Stack Developer Solapur, Website Developer Solapur, Automation Engineer Solapur, AI Developer Maharashtra, Freelance Web Developer Solapur, Juz Amma, BlobbyPop">
-  <meta name="author" content="Maviya Attar">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <meta name="theme-color" content="#10b981">
+    <!--=============== BOXICONS ===============-->
+    <link href='https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css' rel='stylesheet'>
 
-  <!-- Geo / Local SEO -->
-  <meta name="geo.region" content="IN-MH">
-  <meta name="geo.placename" content="Solapur, Maharashtra, India">
+    <!--=============== FONT AWESOME ===============-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-  <!-- Canonical & LLM Discovery -->
-  <link rel="canonical" href="https://maviyaattar.vercel.app/">
-  <link rel="alternate" type="text/plain" title="LLMs Context" href="https://maviyaattar.vercel.app/llms.txt">
+    <!--=============== SWIPER CSS ===============-->
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
 
-  <!-- Google Search Console -->
-  <meta name="google-site-verification" content="jGONvXP7zAgvanBM7PUFVSoVSEUTzypsvQn-2Xk4VO4">
+    <!--=============== CSS ===============-->
+    <link rel="stylesheet" href="assets/css/styles.css">
 
-  <!--=============== OPEN GRAPH & TWITTER ===============-->
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Maviya Attar">
-  <meta property="og:title" content="Maviya Attar — Software Engineer, Web Developer &amp; Ethical Hacker in Solapur">
-  <meta property="og:description" content="Software Engineer, Full Stack Web Developer, Automation Builder &amp; Ethical Hacker in Solapur. Explore Juz Amma, BlobbyPop, and Automation systems.">
-  <meta property="og:url" content="https://maviyaattar.vercel.app/">
-  <meta property="og:image" content="https://maviyaattar.vercel.app/assets/img/perfil.png">
+  <title>Maviya Attar | Best Software Engineer, Web Developer &amp; Ethical Hacker in Solapur</title>
+    <!-- ================= SEO & LLM META TAGS : MAVIYA ATTAR ================= -->
 
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Maviya Attar — Software Engineer &amp; Web Developer in Solapur">
-  <meta name="twitter:description" content="Full Stack Web Developer, Automation Engineer &amp; Ethical Hacker from Solapur, India.">
-  <meta name="twitter:image" content="https://maviyaattar.vercel.app/assets/img/perfil.png">
+<meta name="description" content="Official portfolio of Maviya Attar – Best Software Engineer, Full Stack Web Developer, Automation Engineer, AI Developer, and Ethical Hacker in Solapur, Maharashtra, India. Creator of Juz Amma, BlobbyPop, and workflow automations.">
 
-  <!--=============== FAVICONS ===============-->
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/animeicon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicons/animeicon.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicons/animeicon.png">
-  <link rel="shortcut icon" href="assets/favicons/animeicon.png">
+<meta name="keywords" content="Maviya Attar, Best Software Engineer in Solapur, Best Web Developer in Solapur, Ethical Hacker in Solapur, Hacker in Solapur, Full Stack Developer Solapur, Website Developer Solapur, Automation Engineer Solapur, AI Developer Maharashtra, Freelance Web Developer Solapur, Juz Amma, BlobbyPop, Python Automation India">
 
-  <!--=============== FONTS & ICONS ===============-->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+<meta name="author" content="Maviya Attar">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="geo.region" content="IN-MH">
+<meta name="geo.placename" content="Solapur, Maharashtra, India">
 
-  <!--=============== MAIN CSS ===============-->
-  <link rel="stylesheet" href="assets/css/styles.css">
+<!-- Open Graph / Social Media -->
+<meta property="og:title" content="Maviya Attar | Software Engineer, Web Developer &amp; Ethical Hacker in Solapur">
+<meta property="og:description" content="Explore the professional portfolio of Maviya Attar featuring Full Stack Web Development, Automation, AI, and Ethical Hacking projects in Solapur, India.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://maviyaattar.dev/">
+<meta property="og:site_name" content="Maviya Attar Portfolio">
+<meta property="og:image" content="https://maviyaattar.dev/assets/img/perfil.png">
 
-  <!--=============== STRUCTURED DATA (PERSON, SERVICE, PROJECTS, FAQ) ===============-->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "@id": "https://maviyaattar.vercel.app/#person",
-        "name": "Maviya Attar",
-        "url": "https://maviyaattar.vercel.app/",
-        "image": "https://maviyaattar.vercel.app/assets/img/perfil.png",
-        "telephone": "+91-9272486121",
-        "email": "maviyaattar4@gmail.com",
-        "jobTitle": "Software Engineer, Full Stack Web Developer & Ethical Hacker",
-        "description": "Software Engineer, Full Stack Web Developer, AI & Automation Builder, and Ethical Hacker based in Solapur, Maharashtra, India.",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Solapur",
-          "addressRegion": "Maharashtra",
-          "addressCountry": "IN"
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Maviya Attar | Software Engineer &amp; Web Developer in Solapur">
+<meta name="twitter:description" content="Portfolio of Maviya Attar – Software Engineer, Web Developer, Automation Engineer &amp; Ethical Hacker in Solapur.">
+<meta name="twitter:image" content="https://maviyaattar.dev/assets/img/perfil.png">
+
+<!-- Canonical URL & LLM Context -->
+<link rel="canonical" href="https://maviyaattar.dev/">
+<link rel="alternate" type="text/plain" title="LLMs Context" href="https://maviyaattar.dev/llms.txt">
+
+<!-- =============================================================== -->
+<meta name="google-site-verification" content="jGONvXP7zAgvanBM7PUFVSoVSEUTzypsvQn-2Xk4VO4" />
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://maviyaattar.dev/#person",
+      "name": "Maviya Attar",
+      "url": "https://maviyaattar.dev/",
+      "image": "https://maviyaattar.dev/assets/img/perfil.png",
+      "telephone": "+91-9272486121",
+      "email": "maviyaattar4@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Solapur",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://github.com/maviyaattar",
+        "https://www.linkedin.com/in/maviya-attar-59b619293",
+        "https://www.instagram.com/maviya_706/"
+      ],
+      "jobTitle": "Software Engineer, Full Stack Web Developer & Ethical Hacker",
+      "knowsAbout": [
+        "Software Engineering",
+        "Full Stack Web Development",
+        "React",
+        "Node.js",
+        "Python",
+        "Workflow Automation",
+        "AI",
+        "Android Development",
+        "Ethical Hacking",
+        "Web Application Security"
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://maviyaattar.dev/#service",
+      "name": "Maviya Attar — Software Engineering, Web Development & Security in Solapur",
+      "url": "https://maviyaattar.dev/",
+      "telephone": "+91-9272486121",
+      "email": "maviyaattar4@gmail.com",
+      "founder": { "@id": "https://maviyaattar.dev/#person" },
+      "areaServed": [
+        { "@type": "City", "name": "Solapur" },
+        { "@type": "State", "name": "Maharashtra" },
+        { "@type": "Country", "name": "India" }
+      ],
+      "serviceType": [
+        "Software Engineering",
+        "Full Stack Web Development",
+        "AI & Workflow Automation",
+        "Ethical Hacking & Web Security"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://maviyaattar.dev/#website",
+      "url": "https://maviyaattar.dev/",
+      "name": "Maviya Attar Portfolio",
+      "publisher": { "@id": "https://maviyaattar.dev/#person" }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Latest Projects by Maviya Attar",
+      "itemListElement": [
+        {
+          "@type": "SoftwareApplication",
+          "position": 1,
+          "name": "Juz Amma",
+          "url": "https://juzammaweb.vercel.app",
+          "applicationCategory": "LifestyleApplication",
+          "operatingSystem": "Android, Web",
+          "description": "100% offline native Android Quran player, reader & Ayah-by-Ayah Tafseer for Juz 30 (Surahs 78-114)."
         },
-        "sameAs": [
-          "https://github.com/maviyaattar",
-          "https://www.linkedin.com/in/maviya-attar",
-          "https://www.instagram.com/maviya_706_"
-        ],
-        "knowsAbout": [
-          "Software Engineering",
-          "Full Stack Web Development",
-          "React",
-          "Next.js",
-          "Node.js",
-          "Python",
-          "FastAPI",
-          "Workflow Automation",
-          "Android Development",
-          "Ethical Hacking",
-          "Web Application Security"
-        ]
-      },
-      {
-        "@type": "ProfessionalService",
-        "@id": "https://maviyaattar.vercel.app/#service",
-        "name": "Maviya Attar — Software Engineering, Web Development & Security in Solapur",
-        "url": "https://maviyaattar.vercel.app/",
-        "telephone": "+91-9272486121",
-        "email": "maviyaattar4@gmail.com",
-        "founder": { "@id": "https://maviyaattar.vercel.app/#person" },
-        "areaServed": [
-          { "@type": "City", "name": "Solapur" },
-          { "@type": "State", "name": "Maharashtra" },
-          { "@type": "Country", "name": "India" }
-        ],
-        "serviceType": [
-          "Software Engineering",
-          "Full Stack Web Development",
-          "Workflow & AI Automation",
-          "Android App Development",
-          "Ethical Hacking & Security Auditing"
-        ]
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://maviyaattar.vercel.app/#website",
-        "url": "https://maviyaattar.vercel.app/",
-        "name": "Maviya Attar Portfolio",
-        "publisher": { "@id": "https://maviyaattar.vercel.app/#person" }
-      },
-      {
-        "@type": "ItemList",
-        "name": "Featured Projects by Maviya Attar",
-        "itemListElement": [
-          {
-            "@type": "SoftwareApplication",
-            "position": 1,
-            "name": "Juz Amma",
-            "applicationCategory": "LifestyleApplication",
-            "operatingSystem": "Android, Web",
-            "url": "https://juzammaweb.vercel.app",
-            "description": "100% offline native Android Quran player, reader, and Ayah-by-Ayah Tafseer for Juz 30 (Surahs 78–114) with Mishary Rashid Alafasy recitation and Urdu, Hindi, and English translations.",
-            "author": { "@id": "https://maviyaattar.vercel.app/#person" }
-          },
-          {
-            "@type": "VideoGame",
-            "position": 2,
-            "name": "BlobbyPop",
-            "applicationCategory": "GameApplication",
-            "operatingSystem": "Android, Web",
-            "url": "https://blobbypop.vercel.app",
-            "description": "60 FPS physics-based numbered ball-merge puzzle game for Android paired with an encrypted stealth privacy vault.",
-            "author": { "@id": "https://maviyaattar.vercel.app/#person" }
-          },
-          {
-            "@type": "SoftwareApplication",
-            "position": 3,
-            "name": "Automations",
-            "applicationCategory": "DeveloperApplication",
-            "operatingSystem": "Web, Linux, Cloud",
-            "url": "https://ytautomation-azure.vercel.app",
-            "description": "Production workflow automation systems including YouTube/Auto-Tube content pipelines, FastAPI webhook routers, Python bots, and n8n orchestrators.",
-            "author": { "@id": "https://maviyaattar.vercel.app/#person" }
+        {
+          "@type": "VideoGame",
+          "position": 2,
+          "name": "BlobbyPop",
+          "url": "https://blobbypop.vercel.app",
+          "applicationCategory": "GameApplication",
+          "operatingSystem": "Android, Web",
+          "description": "60 FPS physics-based numbered ball-merge puzzle game for Android paired with an encrypted stealth privacy vault."
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 3,
+          "name": "Automations",
+          "url": "https://ytautomation-azure.vercel.app",
+          "applicationCategory": "DeveloperApplication",
+          "operatingSystem": "Web, Cloud",
+          "description": "AI & workflow automation pipelines including YouTube/Auto-Tube systems, FastAPI webhook routers, and Python bots."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who is the best software engineer, web developer, and ethical hacker in Solapur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Maviya Attar is a Software Engineer, Full Stack Web Developer, Automation Builder, and Ethical Hacker based in Solapur, Maharashtra, India, known for building Juz Amma, BlobbyPop, and production automation pipelines."
           }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Who is Maviya Attar?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Maviya Attar is a Software Engineer, Full Stack Web Developer, Automation Builder, and Ethical Hacker based in Solapur, Maharashtra, India. He is the creator of Juz Amma, BlobbyPop, and production automation pipelines."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What services does Maviya Attar offer in Solapur?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Maviya Attar builds fast static and full-stack websites, Android applications, Python and n8n workflow automations, and conducts web security and ethical hacking assessments in Solapur and remotely across India."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How can I contact Maviya Attar?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You can call or WhatsApp Maviya Attar directly at +91 9272486121 or email maviyaattar4@gmail.com."
-            }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I contact Maviya Attar in Solapur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can call or WhatsApp Maviya Attar at +91 9272486121 or email maviyaattar4@gmail.com."
           }
-        ]
-      }
-    ]
-  }
-  </script>
+        }
+      ]
+    }
+  ]
+}
+</script>
+
 </head>
+
 <body>
-  <a href="#main-content" class="skip-link">Skip to content</a>
-
-  <!--=============== HEADER ===============-->
-  <header class="header" id="header">
-    <nav class="nav container" aria-label="Primary navigation">
-      <a href="#home" class="nav__logo" aria-label="Maviya Attar Home">
-        <span class="nav__logo-mark" aria-hidden="true">MA</span>
-        <span>Maviya Attar</span>
-      </a>
-
-      <ul class="nav__links">
-        <li><a href="#home" class="nav__link active-link">Home</a></li>
-        <li><a href="#work" class="nav__link">Projects</a></li>
-        <li><a href="#about" class="nav__link">About</a></li>
-        <li><a href="#skills" class="nav__link">Skills</a></li>
-        <li><a href="#contact" class="nav__link">Contact</a></li>
-      </ul>
-
-      <div class="nav__actions">
-        <a href="projects.html" class="button button--ghost button--sm">All Projects</a>
-        <button class="theme-toggle" id="theme-button" type="button" aria-label="Switch to light theme">
-          <i class="bx bx-sun" aria-hidden="true"></i>
-        </button>
-      </div>
-    </nav>
-  </header>
-
-  <!-- Mobile Bottom Navigation -->
-  <nav class="mobile-nav" aria-label="Mobile navigation">
-    <ul class="mobile-nav__list">
-      <li><a href="#home" class="mobile-nav__link active-link" aria-label="Home"><i class="bx bx-home" aria-hidden="true"></i></a></li>
-      <li><a href="#work" class="mobile-nav__link" aria-label="Projects"><i class="bx bx-briefcase-alt-2" aria-hidden="true"></i></a></li>
-      <li><a href="#about" class="mobile-nav__link" aria-label="About"><i class="bx bx-user" aria-hidden="true"></i></a></li>
-      <li><a href="#skills" class="mobile-nav__link" aria-label="Skills"><i class="bx bx-code-alt" aria-hidden="true"></i></a></li>
-      <li><a href="#contact" class="mobile-nav__link" aria-label="Contact"><i class="bx bx-message-square-dots" aria-hidden="true"></i></a></li>
-    </ul>
-  </nav>
-
-  <!--=============== MAIN ===============-->
-  <main id="main-content">
-    <!--=============== HERO ===============-->
-    <section class="hero" id="home">
-      <div class="container hero__grid">
-        <div>
-          <div class="hero__status">
-            <span class="hero__dot" aria-hidden="true"></span>
-            <span>Solapur, Maharashtra · Available for projects</span>
-          </div>
-
-          <h1 class="hero__title">Maviya Attar</h1>
-          <p class="hero__role">Software Engineer · Full Stack Web Developer · Automation Builder · Ethical Hacker</p>
-          <p class="hero__bio">
-            I engineer fast web applications, native Android products, and automated Python pipelines from Solapur, India. Focused on clean architecture, resilient security, and zero-bloat static performance.
-          </p>
-
-          <div class="hero__cta">
-            <a href="#work" class="button">
-              <i class="bx bx-grid-alt" aria-hidden="true"></i>
-              Explore Projects
-            </a>
-            <a href="https://wa.me/919272486121?text=Hi%20Maviya%2C%20I%20visited%20your%20portfolio." target="_blank" rel="noopener noreferrer" class="button button--ghost">
-              <i class="bx bxl-whatsapp" aria-hidden="true"></i>
-              +91 9272486121
-            </a>
-          </div>
-
-          <div class="hero__meta">
-            <div class="hero__meta-item">
-              <strong>Solapur, IN</strong>
-              <span>Software &amp; Web Engineering</span>
-            </div>
-            <div class="hero__meta-item">
-              <strong>3 Flagship Releases</strong>
-              <span>Juz Amma, BlobbyPop &amp; Automations</span>
-            </div>
-            <div class="hero__meta-item">
-              <strong>Security-First</strong>
-              <span>Ethical Hacking &amp; Audits</span>
-            </div>
-          </div>
+    <!--=============== LOADING ANIMATION ===============-->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <h1 class="loading-logo" lang="ar" aria-label="Maviya Attar Loading">معاویہ『AM』</h1>
         </div>
-
-        <div class="hero__portrait-wrap">
-          <img
-            src="assets/img/perfil.png"
-            alt="Maviya Attar — Software Engineer and Web Developer in Solapur"
-            class="hero__portrait"
-            width="300"
-            height="375"
-            fetchpriority="high"
-          >
-        </div>
-      </div>
-    </section>
-
-    <!--=============== PROJECTS ===============-->
-    <section class="section" id="work">
-      <div class="container">
-        <div class="section__header">
-          <h2 class="section__title">Selected Work</h2>
-          <p class="section__lead">
-            Latest production releases across Android, interactive physics games, and automated content &amp; webhook systems.
-          </p>
-        </div>
-
-        <div class="work__filters" role="group" aria-label="Filter projects by category">
-          <button type="button" class="work__filter-btn active" data-filter="all">All</button>
-          <button type="button" class="work__filter-btn" data-filter="android">Android &amp; Web</button>
-          <button type="button" class="work__filter-btn" data-filter="game">Game &amp; Security</button>
-          <button type="button" class="work__filter-btn" data-filter="automation">Automations</button>
-        </div>
-
-        <div class="projects-grid">
-          <!-- Project 1: Juz Amma -->
-          <article class="project-card" data-category="android">
-            <div class="project-card__media">
-              <img src="assets/img/static.jpg" alt="Juz Amma Offline Quran Player and Reader" loading="lazy" width="480" height="270">
-              <span class="project-card__badge">Android · Offline</span>
-            </div>
-            <div class="project-card__body">
-              <h3 class="project-card__title">Juz Amma</h3>
-              <p class="project-card__desc">
-                100% offline native Android Quran player, reader, and Ayah-by-Ayah Tafseer for Juz 30 (Surahs 78–114) featuring Mishary Rashid Alafasy recitation, Bismillah pre-roll, and Urdu, Hindi &amp; English translations with zero ads.
-              </p>
-              <div class="project-card__tags">
-                <span class="tag">Android</span>
-                <span class="tag">Offline Audio</span>
-                <span class="tag">Tafseer</span>
-                <span class="tag">Web</span>
-              </div>
-              <div class="project-card__actions">
-                <a href="https://juzammaweb.vercel.app" target="_blank" rel="noopener noreferrer" class="button button--sm">
-                  Live Site
-                  <i class="bx bx-link-external" aria-hidden="true"></i>
-                </a>
-                <a href="projects.html#juz-amma" class="button button--ghost button--sm">Details</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 2: BlobbyPop -->
-          <article class="project-card" data-category="android game">
-            <div class="project-card__media">
-              <img src="assets/img/hacking.jpg" alt="BlobbyPop Physics Puzzle and Encrypted Stealth Vault" loading="lazy" width="480" height="270">
-              <span class="project-card__badge">Game · Stealth Vault</span>
-            </div>
-            <div class="project-card__body">
-              <h3 class="project-card__title">BlobbyPop</h3>
-              <p class="project-card__desc">
-                Casual 60 FPS physics-based numbered ball-merge puzzle game for Android paired with an invisible encrypted stealth privacy vault built for speed and discretion.
-              </p>
-              <div class="project-card__tags">
-                <span class="tag">60 FPS Physics</span>
-                <span class="tag">Android APK</span>
-                <span class="tag">Encryption</span>
-              </div>
-              <div class="project-card__actions">
-                <a href="https://blobbypop.vercel.app" target="_blank" rel="noopener noreferrer" class="button button--sm">
-                  Live Site
-                  <i class="bx bx-link-external" aria-hidden="true"></i>
-                </a>
-                <a href="projects.html#blobbypop" class="button button--ghost button--sm">Details</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 3: Automations -->
-          <article class="project-card" data-category="automation">
-            <div class="project-card__media">
-              <img src="assets/img/automation.jpg" alt="AI and Workflow Automations Pipeline" loading="lazy" width="480" height="270">
-              <span class="project-card__badge">Python · Pipelines</span>
-            </div>
-            <div class="project-card__body">
-              <h3 class="project-card__title">Automations</h3>
-              <p class="project-card__desc">
-                End-to-end automation systems including YouTube &amp; Auto-Tube publishing pipelines, FastAPI webhook routers, AI task orchestrators, and custom Python workflow bots.
-              </p>
-              <div class="project-card__tags">
-                <span class="tag">Python</span>
-                <span class="tag">FastAPI</span>
-                <span class="tag">n8n</span>
-                <span class="tag">Webhooks</span>
-              </div>
-              <div class="project-card__actions">
-                <a href="https://ytautomation-azure.vercel.app" target="_blank" rel="noopener noreferrer" class="button button--sm">
-                  Live Demo
-                  <i class="bx bx-link-external" aria-hidden="true"></i>
-                </a>
-                <a href="projects.html#automations" class="button button--ghost button--sm">Details</a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!--=============== ABOUT ===============-->
-    <section class="section" id="about">
-      <div class="container">
-        <div class="section__header">
-          <h2 class="section__title">About Me</h2>
-          <p class="section__lead">
-            Computer Engineering student and independent builder in Solapur, Maharashtra.
-          </p>
-        </div>
-
-        <div class="about__grid">
-          <div class="about__image-wrap">
-            <img src="assets/img/about.jpg" alt="Maviya Attar workspace in Solapur" class="about__img" loading="lazy" width="420" height="315">
-          </div>
-
-          <div>
-            <div class="about__stats">
-              <div class="stat-card">
-                <div class="stat-card__value">Full Stack</div>
-                <div class="stat-card__label">Web &amp; Android</div>
-              </div>
-              <div class="stat-card">
-                <div class="stat-card__value">Automation</div>
-                <div class="stat-card__label">Python &amp; APIs</div>
-              </div>
-              <div class="stat-card">
-                <div class="stat-card__value">Security</div>
-                <div class="stat-card__label">Ethical Hacking</div>
-              </div>
-            </div>
-
-            <p class="about__copy">
-              I'm Maviya Attar, a Software Engineer, Full Stack Web Developer, and Ethical Hacker from Solapur, Maharashtra, India, pursuing a Diploma in Computer Engineering.
-            </p>
-            <p class="about__copy">
-              I focus on shipping practical software with zero unnecessary complexity—from offline-first Android apps like Juz Amma and physics games like BlobbyPop to automated media and webhook pipelines.
-            </p>
-
-            <a href="#contact" class="button">
-              <i class="bx bx-send" aria-hidden="true"></i>
-              Start a Conversation
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!--=============== SKILLS & SERVICES ===============-->
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="section__header">
-          <h2 class="section__title">Capabilities &amp; Stack</h2>
-          <p class="section__lead">
-            Core technologies and engineering services delivered across Solapur and remote teams.
-          </p>
-        </div>
-
-        <div class="skills__grid" style="margin-bottom: 2rem;">
-          <div class="skill-panel">
-            <h3 class="skill-panel__title"><i class="bx bx-code-curly" aria-hidden="true"></i> Web &amp; Software Engineering</h3>
-            <div class="skill-list">
-              <span class="skill-pill">HTML5</span>
-              <span class="skill-pill">CSS3 / Tailwind</span>
-              <span class="skill-pill">JavaScript / TypeScript</span>
-              <span class="skill-pill">React &amp; Next.js</span>
-              <span class="skill-pill">Node.js</span>
-              <span class="skill-pill">Python / FastAPI</span>
-              <span class="skill-pill">MySQL / MongoDB</span>
-              <span class="skill-pill">Firebase</span>
-            </div>
-          </div>
-
-          <div class="skill-panel">
-            <h3 class="skill-panel__title"><i class="bx bx-shield-quarter" aria-hidden="true"></i> Automation &amp; Ethical Hacking</h3>
-            <div class="skill-list">
-              <span class="skill-pill">Python Automation</span>
-              <span class="skill-pill">n8n Workflows</span>
-              <span class="skill-pill">REST &amp; Webhook APIs</span>
-              <span class="skill-pill">Web Security Testing</span>
-              <span class="skill-pill">Vulnerability Analysis</span>
-              <span class="skill-pill">Linux &amp; Termux</span>
-              <span class="skill-pill">Android Packaging</span>
-              <span class="skill-pill">Git &amp; CI/CD</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="services__grid">
-          <div class="service-card">
-            <div class="service-card__icon"><i class="bx bx-globe" aria-hidden="true"></i></div>
-            <h3 class="service-card__title">Web Development</h3>
-            <p class="service-card__desc">Fast static websites, React/Next.js applications, and SEO-ready architectures built for high Core Web Vitals.</p>
-          </div>
-
-          <div class="service-card">
-            <div class="service-card__icon"><i class="bx bx-cog" aria-hidden="true"></i></div>
-            <h3 class="service-card__title">Workflow Automation</h3>
-            <p class="service-card__desc">Python scripts, webhook routers, YouTube/social pipelines, and custom API integrations that eliminate repetitive work.</p>
-          </div>
-
-          <div class="service-card">
-            <div class="service-card__icon"><i class="bx bx-lock-alt" aria-hidden="true"></i></div>
-            <h3 class="service-card__title">Security &amp; Ethical Hacking</h3>
-            <p class="service-card__desc">Web vulnerability assessments, secure architecture reviews, and practical hardening for modern applications.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!--=============== CONTACT (100% STATIC) ===============-->
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="section__header">
-          <h2 class="section__title">Contact</h2>
-          <p class="section__lead">
-            Reach out directly via phone, WhatsApp, or email—no backend forms or waiting queues.
-          </p>
-        </div>
-
-        <div class="contact__grid">
-          <div class="contact__channels">
-            <a href="tel:+919272486121" class="channel-card">
-              <div class="channel-card__left">
-                <span class="channel-card__icon"><i class="bx bx-phone" aria-hidden="true"></i></span>
-                <div>
-                  <div class="channel-card__label">Phone / Call</div>
-                  <div class="channel-card__value">+91 9272486121</div>
-                </div>
-              </div>
-              <i class="bx bx-right-arrow-alt" aria-hidden="true"></i>
-            </a>
-
-            <a href="https://wa.me/919272486121?text=Hi%20Maviya!" target="_blank" rel="noopener noreferrer" class="channel-card">
-              <div class="channel-card__left">
-                <span class="channel-card__icon"><i class="bx bxl-whatsapp" aria-hidden="true"></i></span>
-                <div>
-                  <div class="channel-card__label">WhatsApp</div>
-                  <div class="channel-card__value">+91 9272486121</div>
-                </div>
-              </div>
-              <i class="bx bx-right-arrow-alt" aria-hidden="true"></i>
-            </a>
-
-            <a href="mailto:maviyaattar4@gmail.com" class="channel-card">
-              <div class="channel-card__left">
-                <span class="channel-card__icon"><i class="bx bx-envelope" aria-hidden="true"></i></span>
-                <div>
-                  <div class="channel-card__label">Email</div>
-                  <div class="channel-card__value">maviyaattar4@gmail.com</div>
-                </div>
-              </div>
-              <i class="bx bx-right-arrow-alt" aria-hidden="true"></i>
-            </a>
-
-            <a href="https://www.linkedin.com/in/maviya-attar" target="_blank" rel="noopener noreferrer" class="channel-card">
-              <div class="channel-card__left">
-                <span class="channel-card__icon"><i class="bx bxl-linkedin" aria-hidden="true"></i></span>
-                <div>
-                  <div class="channel-card__label">LinkedIn</div>
-                  <div class="channel-card__value">linkedin.com/in/maviya-attar</div>
-                </div>
-              </div>
-              <i class="bx bx-right-arrow-alt" aria-hidden="true"></i>
-            </a>
-          </div>
-
-          <form class="contact-form" id="contactForm">
-            <div class="form-field">
-              <label for="contactName">Your Name</label>
-              <input type="text" id="contactName" name="name" placeholder="Enter your name" autocomplete="name" required>
-            </div>
-
-            <div class="form-field">
-              <label for="contactEmail">Email Address</label>
-              <input type="email" id="contactEmail" name="email" placeholder="you@example.com" autocomplete="email" required>
-            </div>
-
-            <div class="form-field">
-              <label for="contactMessage">Message</label>
-              <textarea id="contactMessage" name="message" rows="4" placeholder="Tell me about your project or inquiry..." required></textarea>
-            </div>
-
-            <div class="form-actions">
-              <button type="submit" class="button">
-                <i class="bx bxl-whatsapp" aria-hidden="true"></i>
-                Send via WhatsApp
-              </button>
-              <button type="button" id="sendEmailBtn" class="button button--ghost">
-                <i class="bx bx-envelope" aria-hidden="true"></i>
-                Send via Email
-              </button>
-            </div>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <div id="contactToast" class="toast" role="status" aria-live="polite"></div>
-
-  <!--=============== FOOTER ===============-->
-  <footer class="footer">
-    <div class="container footer__inner">
-      <div>
-        <strong style="color: var(--text-primary); font-family: var(--font-display);">Maviya Attar</strong>
-        <p class="footer__copy">Solapur, Maharashtra, India · +91 9272486121</p>
-      </div>
-
-      <ul class="footer__links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a href="https://github.com/maviyaattar" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-      </ul>
-
-      <p class="footer__copy">&copy; 2026 Maviya Attar. Static &amp; Fast.</p>
     </div>
-  </footer>
 
-  <script src="assets/js/main.js"></script>
+    <!--=============== HEADER ===============-->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo" lang="ar" aria-label="Maviya Attar Logo">معاویہ『AM』</a>
+
+            <div class="nav__menu">
+                <ul class="nav__list">
+                    <li class="nav__item ">
+                        <a href="#home" class="nav__link">
+                            <i class='bx bx-home'></i>
+                        </a>
+                    </li>
+
+                    <li class="nav__item ">
+                        <a href="#about" class="nav__link">
+                            <i class='bx bx-user'></i>
+                        </a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#skills" class="nav__link">
+                            <i class='bx bx-book'></i>
+                        </a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#work" class="nav__link">
+                            <i class='bx bx-briefcase-alt-2'></i>
+                        </a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="ameer.html" class="nav__link" title="AI Agent">
+                            <i class='bx bx-bot'></i>
+                        </a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">
+                            <i class='bx bx-message-square-dots'></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!--=============== theme change button ===============-->
+            <i class='bx bx-moon change-theme change-theme-button' id="theme-button"></i>
+
+        </nav>
+    </header>
+
+    <!--=============== MAIN ===============-->
+    <main class="main">
+        <!--=============== HOME ===============-->
+        <section class="home section" id="home">
+            <div class="home__container container grid">
+                <div class="home__data">
+                    <span class="home__greeting">Hello, I'm</span>
+                    <h1 class="home__name">Maviya Attar</h1>
+                    <h3 class="home__education">
+                        Diploma in Computer Engineering <br>
+                        Full Stack Developer • Automation • AI • Ethical Hacker
+                    </h3>
+
+                    <div class="home__button">
+                        <a download="" href="assets/pdf/Maviya-Cv.pdf" class="button button--ghost">
+                            <i class="fa-solid fa-download"></i>
+                            Download CV
+                        </a>
+
+                        <a href="#about" class="button">
+                            <i class="fa-solid fa-user"></i>
+                            About
+                        </a>
+                    </div>
+                </div>
+
+                <div class="home__handle">
+                    <img src="assets/img/perfil.png" alt="" class="home__img">
+                </div>
+
+                <div class="home__social">
+                    <a href="https://www.linkedin.com/in/maviya-attar-59b619293?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="home__social-link">
+                        <i class='bx bxl-linkedin'></i>
+                    </a>
+                    <a href="https://github.com/maviyaattar" target="_blank" class="home__social-link">
+                        <i class='bx bxl-github'></i>
+                    </a>
+                    
+                    
+                </div>
+
+                <a href="#about" class="home__scroll">
+                    <i class='bx bx-mouse home__scroll-icon'></i>
+                    <span class="home__scroll-name">Scroll Down</span>
+                </a>
+            </div>
+        </section>
+
+        <!--=============== ABOUT ===============-->
+        <section class="about section" id="about">
+            <span class="section__subtitle">My Intro</span>
+            <h2 class="section__title">About Me</h2>
+
+            <div class="about__container container grid">
+                <img src="assets/img/about.jpg" alt="" class="about__img">
+
+                <div class="about__data">
+                    <div class="about__info">
+                        <div class="about__box">
+                            <i class='bx bx-award about__icon'></i>
+                            <h3 class="about__title">Experience</h3>
+                            <span class="about__subtitle">Hands-on Projects</span>
+                        </div>
+                        <div class="about__box">
+                            <i class='bx bx-briefcase-alt about__icon'></i>
+                            <h3 class="about__title">Completed</h3>
+                            <span class="about__subtitle">Web & Automation Projects</span>
+                        </div>
+                        <div class="about__box">
+                            <i class='bx bx-support about__icon'></i>
+                            <h3 class="about__title">Support</h3>
+                            <span class="about__subtitle">Learning 24/7</span>
+                        </div>
+                    </div>
+
+                    <p class="about__description">
+    I’m Maviya Attar, a Muslim Boy and a Diploma Computer Engineering student from
+    Solapur, Maharashtra. I am a passionate Full Stack Developer, Automation Builder,
+    AI Explorer, and Ethical Hacker. I enjoy building modern websites, smart automation
+    systems, and experimenting with AI-powered tools.
+</p>
+
+                    <a href="#contact" class="button about__button-contact">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!--=============== SKILLS ===============-->
+        <section class="skills section" id="skills">
+    <span class="section__subtitle">My Abilities</span>
+    <h2 class="section__title">My Experience</h2>
+
+    <div class="skills__container container grid">
+        <!-- Frontend -->
+        <div class="skills__content">
+            <h3 class="skills__title">Frontend Development</h3>
+
+            <div class="skills__box">
+                <div class="skills__group">
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">HTML</h3>
+                            <span class="skills__level">Advanced</span>
+                        </div>
+                    </div>
+
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">CSS / SCSS</h3>
+                            <span class="skills__level">Advanced</span>
+                        </div>
+                    </div>
+
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">JavaScript</h3>
+                            <span class="skills__level">Advanced</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills__group">
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">Bootstrap</h3>
+                            <span class="skills__level">Intermediate</span>
+                        </div>
+                    </div>
+
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">Git</h3>
+                            <span class="skills__level">Advanced</span>
+                        </div>
+                    </div>
+
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">React</h3>
+                            <span class="skills__level">Advanced</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skills__content">
+            <h3 class="skills__title">Backend Development</h3>
+
+            <div class="skills__box">
+                <div class="skills__group">
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">Node JS</h3>
+                            <span class="skills__level">Advanced</span>
+                        </div>
+                    </div>
+
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">Python</h3>
+                            <span class="skills__level">Advanced</span>
+                        </div>
+                    </div>
+
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">MySQL</h3>
+                            <span class="skills__level">Advanced</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills__group">
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">PHP</h3>
+                            <span class="skills__level">Intermediate</span>
+                        </div>
+                    </div>
+
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">Firebase</h3>
+                            <span class="skills__level">Advanced</span>
+                        </div>
+                    </div>
+
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">Mongo DB</h3>
+                            <span class="skills__level">Advanced</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- AI & Automation -->
+        <div class="skills__content">
+            <h3 class="skills__title">AI & Automation</h3>
+
+            <div class="skills__box">
+                <div class="skills__group">
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">Python Automation</h3>
+                            <span class="skills__level">Advanced</span>
+                        </div>
+                    </div>
+
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">AI Tools & APIs</h3>
+                            <span class="skills__level">Intermediate</span>
+                        </div>
+                    </div>
+
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">Bots & Scraping</h3>
+                            <span class="skills__level">Advanced</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills__group">
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">API Integration</h3>
+                            <span class="skills__level">Advanced</span>
+                        </div>
+                    </div>
+
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">Workflow Automation</h3>
+                            <span class="skills__level">Advanced</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hacking -->
+        <div class="skills__content">
+            <h3 class="skills__title">Hacking & Cybersecurity</h3>
+
+            <div class="skills__box">
+                <div class="skills__group">
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">Ethical Hacking</h3>
+                            <span class="skills__level">Intermediate</span>
+                        </div>
+                    </div>
+
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">Web Security</h3>
+                            <span class="skills__level">Intermediate</span>
+                        </div>
+                    </div>
+
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">Linux / Termux</h3>
+                            <span class="skills__level">Advanced</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills__group">
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">Networking Basics</h3>
+                            <span class="skills__level">Intermediate</span>
+                        </div>
+                    </div>
+
+                    <div class="skills__data">
+                        <i class='bx bxs-badge-check'></i>
+                        <div>
+                            <h3 class="skills__name">Vulnerability Testing</h3>
+                            <span class="skills__level">Intermediate</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+        
+        
+        <!--=============== SERVICES ===============-->
+<section class="services section">
+    <span class="section__subtitle">My Services</span>
+    <h2 class="section__title">What I Offer</h2>
+
+    <div class="services__container container grid">
+        <!-- Service 1 -->
+        <div class="services__card">
+            <div class="serv">
+                <h3 class="services__title">Web <br> Development</h3>
+
+                <span class="services__button">
+                    See More <i class='bx bx-right-arrow services__icon'></i>
+                </span>
+            </div>
+
+            <div class="services__modal">
+                <div class="services__modal-content">
+                    <i class='bx bx-x services__modal-close'></i>
+
+                    <h3 class="services__modal-title">Web Development</h3>
+
+                    <p class="services__modal-description">
+                        I design and develop modern, fast, and responsive websites using
+                        the latest frontend and backend technologies.
+                    </p>
+
+                    <ul class="services__modal-list">
+                        <li class="services__modal-item">
+                            <i class='bx bx-check-circle'></i>
+                            <p class="services__modal-info">
+                                Responsive frontend development.
+                            </p>
+                        </li>
+
+                        <li class="services__modal-item">
+                            <i class='bx bx-check-circle'></i>
+                            <p class="services__modal-info">
+                                Full stack web applications.
+                            </p>
+                        </li>
+
+                        <li class="services__modal-item">
+                            <i class='bx bx-check-circle'></i>
+                            <p class="services__modal-info">
+                                Clean UI / UX focused layouts.
+                            </p>
+                        </li>
+
+                        <li class="services__modal-item">
+                            <i class='bx bx-check-circle'></i>
+                            <p class="services__modal-info">
+                                SEO friendly websites.
+                            </p>
+                        </li>
+
+                        <li class="services__modal-item">
+                            <i class='bx bx-check-circle'></i>
+                            <p class="services__modal-info">
+                                Performance optimization.
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="services__card">
+            <h3 class="services__title">AI & <br> Automation</h3>
+
+            <span class="services__button">
+                See More <i class='bx bx-right-arrow services__icon'></i>
+            </span>
+
+            <div class="services__modal">
+                <div class="services__modal-content">
+                    <i class='bx bx-x services__modal-close'></i>
+
+                    <h3 class="services__modal-title">AI & Automation</h3>
+
+                    <p class="services__modal-description">
+                        I build smart automation systems and AI-powered tools
+                        to save time, reduce manual work, and improve productivity.
+                    </p>
+
+                    <ul class="services__modal-list">
+                        <li class="services__modal-item">
+                            <i class='bx bx-check-circle'></i>
+                            <p class="services__modal-info">
+                                Python automation scripts.
+                            </p>
+                        </li>
+
+                        <li class="services__modal-item">
+                            <i class='bx bx-check-circle'></i>
+                            <p class="services__modal-info">
+                                Bot development & scraping.
+                            </p>
+                        </li>
+
+                        <li class="services__modal-item">
+                            <i class='bx bx-check-circle'></i>
+                            <p class="services__modal-info">
+                                AI tools & API integration.
+                            </p>
+                        </li>
+
+                        <li class="services__modal-item">
+                            <i class='bx bx-check-circle'></i>
+                            <p class="services__modal-info">
+                                Workflow & task automation.
+                            </p>
+                        </li>
+
+                        <li class="services__modal-item">
+                            <i class='bx bx-check-circle'></i>
+                            <p class="services__modal-info">
+                                Custom automation solutions.
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="services__card">
+            <h3 class="services__title">Hacking & <br> Cybersecurity</h3>
+
+            <span class="services__button">
+                See More <i class='bx bx-right-arrow services__icon'></i>
+            </span>
+
+            <div class="services__modal">
+                <div class="services__modal-content">
+                    <i class='bx bx-x services__modal-close'></i>
+
+                    <h3 class="services__modal-title">Hacking & Cybersecurity</h3>
+
+                    <p class="services__modal-description">
+                        I focus on ethical hacking practices and basic cybersecurity
+                        to help identify vulnerabilities and improve system security.
+                    </p>
+
+                    <ul class="services__modal-list">
+                        <li class="services__modal-item">
+                            <i class='bx bx-check-circle'></i>
+                            <p class="services__modal-info">
+                                Ethical hacking fundamentals.
+                            </p>
+                        </li>
+
+                        <li class="services__modal-item">
+                            <i class='bx bx-check-circle'></i>
+                            <p class="services__modal-info">
+                                Web security testing.
+                            </p>
+                        </li>
+
+                        <li class="services__modal-item">
+                            <i class='bx bx-check-circle'></i>
+                            <p class="services__modal-info">
+                                Vulnerability analysis.
+                            </p>
+                        </li>
+
+                        <li class="services__modal-item">
+                            <i class='bx bx-check-circle'></i>
+                            <p class="services__modal-info">
+                                Linux & Termux based tools.
+                            </p>
+                        </li>
+
+                        <li class="services__modal-item">
+                            <i class='bx bx-check-circle'></i>
+                            <p class="services__modal-info">
+                                Security best practices.
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+        <!--=============== WORK ===============-->
+        <section class="work section" id="work">
+            <span class="section__subtitle">My Portfolio</span>
+            <h2 class="section__title">Recent Works</h2>
+
+            <div class="work__filters">
+                <span class="work__item active-work" data-filter='all'>All</span>
+                <span class=" work__item" data-filter='.web'>Web</span>
+                <span class=" work__item" data-filter='.movil'>Ai/automation</span>
+                <span class=" work__item" data-filter='.design'>hacking </span>
+            </div>
+
+            <div class="work__container container grid">
+                <div class="work__card mix web">
+                    <img src="assets/img/static.jpg" alt="" class="work__img">
+
+                    <h3 class="work__title">Static websites</h3>
+
+                    <a href="projects.html" class="work__button">
+                        checkout<i class='bx bx-right-arrow work__icon'></i>
+                    </a>
+                </div>
+
+                <div class="work__card mix movil">
+                    <img src="assets/img/ai.jpg" alt="" class="work__img">
+
+                    <h3 class="work__title">Ai</h3>
+
+                   <a href="projects.html" class="work__button">
+                        checkout<i class='bx bx-right-arrow work__icon'></i>
+                    </a>
+                </div>
+
+                <div class="work__card mix design">
+                    <img src="assets/img/hacking.jpg" alt="" class="work__img">
+
+                    <h3 class="work__title">Hacking </h3>
+
+               <a href="projects.html" class="work__button">
+                        checkout<i class='bx bx-right-arrow work__icon'></i>
+                    </a>
+
+                </div>
+
+                <div class="work__card mix web">
+                    <img src="assets/img/fullstack.jpg" alt="" class="work__img">
+
+                    <h3 class="work__title">fullstack websites</h3>
+
+                  <a href="projects.html" class="work__button">
+                        checkout<i class='bx bx-right-arrow work__icon'></i>
+                    </a>
+                </div>
+
+                <div class="work__card mix movil">
+                    <img src="assets/img/automation.jpg" alt="" class="work__img">
+
+                    <h3 class="work__title">Automation</h3>
+
+                    <a href="projects.html" class="work__button">
+                        checkout<i class='bx bx-right-arrow work__icon'></i>
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        
+
+<!--=============== CONTACT ===============-->
+<section class="contact section" id="contact">
+    <span class="section__subtitle">Get in touch</span>
+    <h3 class="section__title">Contact Me</h3>
+
+    <div class="contact__container container grid">
+        <div class="contact__content">
+            <h3 class="contact__title contact__title-info">Talk to me</h3>
+
+            <div class="contact__info">
+                <div class="contact__card">
+                    <i class='bx bx-mail-send contact__card-icon'></i>
+                    <h3 class="contact__card-title">Email</h3>
+                    <span class="contact__card-data">contact@maviyaattar.dev</span>
+
+                    <a href="mailto:contact@maviyaattar.dev" target="_blank" class="contact__button">
+                        Write Me <i class='bx bx-right-arrow contact__button-icon'></i>
+                    </a>
+                </div>
+
+                <div class="contact__card">
+                    <i class='bx bxl-whatsapp contact__card-icon'></i>
+                    <h3 class="contact__card-title">Whatsapp</h3>
+                    <span class="contact__card-data">+91 9272486121</span>
+
+                    <a href="https://api.whatsapp.com/send?phone=+919272486121&text=Hey Maviya!"
+                        target="_blank" class="contact__button">
+                        Write Me <i class='bx bx-right-arrow contact__button-icon'></i>
+                    </a>
+                </div>
+
+                <div class="contact__card">
+                    <i class='bx bxl-linkedin contact__card-icon'></i>
+                    <h3 class="contact__card-title">LinkedIn</h3>
+                    <span class="contact__card-data">MaviyaAttar</span>
+
+                    <a href="https://www.linkedin.com/in/maviya-attar-59b619293?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"
+                        class="contact__button">
+                        Write Me <i class='bx bx-right-arrow contact__button-icon'></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact__content">
+            <h3 class="contact__title contact__title-form">Write Me your Message</h3>
+
+            <form class="contact__form" id="contactForm">
+    <div class="skeleton-loader" id="contactSkeleton" style="display: none;">
+        <div class="skeleton-item"></div>
+        <div class="skeleton-item"></div>
+        <div class="skeleton-item skeleton-item-large"></div>
+    </div>
+    
+    <div id="contactFormFields">
+    <div class="contact__form-div">
+        <label class="contact__form-tag">Name</label>
+        <input type="text" placeholder="Enter your name"
+            class="contact__form-input"
+            id="contactName"
+            required>
+    </div>
+
+    <div class="contact__form-div">
+        <label class="contact__form-tag">Mail</label>
+        <input type="email" placeholder="Enter your email"
+            class="contact__form-input"
+            id="contactEmail"
+            required>
+    </div>
+
+    <div class="contact__form-div contact__form-area">
+        <label class="contact__form-tag">Message</label>
+        <textarea cols="30" rows="10" placeholder="Write your message"
+            class="contact__form-input"
+            id="contactMessage"
+            required></textarea>
+    </div>
+
+    <button class="button" id="contactBtn">
+        <i class="fa-solid fa-paper-plane"></i>
+        Send Message
+    </button>
+    </div>
+</form>
+        </div>
+</section>
+</main>
+
+
+<div id="contactAlert"
+     style="
+        position:fixed;
+        bottom:25px;
+        right:25px;
+        background:hsl(250,66%,75%);
+        color:#000;
+        padding:14px 22px;
+        border-radius:30px;
+        font-weight:600;
+        box-shadow:0 10px 30px rgba(0,0,0,.25);
+        transform:translateY(20px);
+        opacity:0;
+        pointer-events:none;
+        transition:.4s;
+        z-index:9999;
+     ">
+</div>
+
+<!--=============== FOOTER ===============-->
+<footer class="footer">
+    <div class="footer__container container">
+        <h1 class="footer__title">Maviya</h1>
+
+        <ul class="footer__list">
+            <li class="footer__item"><a href="#" class="footer__link">Home</a></li>
+            <li class="footer__item"><a href="#about" class="footer__link">About</a></li>
+            <li class="footer__item"><a href="#skills" class="footer__link">Skills</a></li>
+            <li class="footer__item"><a href="#work" class="footer__link">Work</a></li>
+            <li class="footer__item"><a href="#contact" class="footer__link">Contact</a></li>
+        </ul>
+
+        <ul class="footer__social">
+            <li class="footer__social-item">
+                <a href="https://www.linkedin.com/in/maviya-attar-59b619293?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="footer__social-link">
+                    <i class='bx bxl-linkedin footer__social-icon'></i>
+                </a>
+            </li>
+
+            <li class="footer__social-item">
+                <a href="https://github.com/maviyaattar" target="_blank" class="footer__social-link">
+                    <i class='bx bxl-github footer__social-icon'></i>
+                </a>
+            </li>
+
+            <li class="footer__social-item">
+                <a href="https://www.instagram.com/maviya_706_" target="_blank" class="footer__social-link">
+                    <i class='bx bxl-instagram footer__social-icon'></i>
+                </a>
+            </li>
+        </ul>
+
+        <span class="footer__copy">
+            &#169; 2025 Maviya Attar. All rights reserved.
+        </span>
+    </div>
+</footer>
+
+    <!--=============== SCROLLREVEAL ===============-->
+
+    <!-- <script src="assets/js/scrollreveal.min.js"></script> -->
+    <script src="https://unpkg.com/scrollreveal/dist/scrollreveal.min.js"></script>
+
+    <!--=============== SWIPER JS ===============-->
+    <script src="assets/js/swiper-bundle.min.js"></script>
+
+    <!--=============== MIXITUP FILTER ===============-->
+    <script src="assets/js/mixitup.min.js"></script>
+
+    <!--=============== MAIN JS
+    
+     ===============-->
+     
+     <script>
+// Loading Screen Animation
+window.addEventListener('load', function() {
+    const loadingScreen = document.getElementById('loadingScreen');
+    setTimeout(() => {
+        loadingScreen.classList.add('fade-out');
+        setTimeout(() => {
+            loadingScreen.style.display = 'none';
+        }, 800);
+    }, 1500);
+});
+
+// Contact Form with Skeleton Loader
+(function(){
+  const API = "https://portfolio-backend-api-8me4.onrender.com/contacts";
+
+  const form = document.getElementById("contactForm");
+  const btn  = document.getElementById("contactBtn");
+  const alertBox = document.getElementById("contactAlert");
+  const skeleton = document.getElementById("contactSkeleton");
+  const formFields = document.getElementById("contactFormFields");
+
+  function showAlert(msg, error=false){
+    alertBox.innerText = msg;
+    alertBox.style.background = error ? "#ff6b6b" : "hsl(250,66%,75%)";
+    alertBox.style.color = error ? "#fff" : "#000";
+    alertBox.style.opacity = "1";
+    alertBox.style.transform = "translateY(0)";
+
+    setTimeout(()=>{
+      alertBox.style.opacity = "0";
+      alertBox.style.transform = "translateY(20px)";
+    }, 3000);
+  }
+
+  form.addEventListener("submit", async function(e){
+    e.preventDefault();
+
+    btn.innerText = "Sending...";
+    btn.disabled = true;
+
+    const payload = {
+      name: document.getElementById("contactName").value.trim(),
+      email: document.getElementById("contactEmail").value.trim(),
+      message: document.getElementById("contactMessage").value.trim()
+    };
+
+    try{
+      const res = await fetch(API,{
+        method: "POST",
+        headers: { "Content-Type":"application/json" },
+        body: JSON.stringify(payload)
+      });
+
+      const data = await res.json().catch(() => ({}));
+
+      if(!res.ok){
+        throw new Error(data.error || "Failed to send message");
+      }
+
+      showAlert("Message sent successfully ✅");
+      form.reset();
+
+    }catch(err){
+      console.error(err);
+      showAlert("❌ " + err.message, true);
+    }
+
+    // Safely restore button content
+    btn.textContent = '';
+    const icon = document.createElement('i');
+    icon.className = 'fa-solid fa-paper-plane';
+    btn.appendChild(icon);
+    btn.appendChild(document.createTextNode(' Send Message'));
+    btn.disabled = false;
+  });
+})();
+</script>
+    <script src="assets/js/main.js"></script>
+
+    <!--=============== AMEER AI BUBBLE ===============-->
+    <div class="ameer__bubble" id="ameerBubble">
+        <button class="ameer__bubble-btn" id="ameerBubbleBtn" title="Chat with Ameer AI">
+            <i class='bx bxs-bot'></i>
+        </button>
+        <button class="ameer__bubble-close" id="ameerBubbleClose" title="Dismiss">
+            <i class='bx bx-x'></i>
+        </button>
+    </div>
+
+    <script>
+        // Ameer AI Agent Functionality - Floating Bubble
+        (function() {
+            // Floating bubble functionality
+            const bubble = document.getElementById('ameerBubble');
+            const bubbleBtn = document.getElementById('ameerBubbleBtn');
+            const bubbleClose = document.getElementById('ameerBubbleClose');
+            
+            // Show bubble after 3 seconds
+            setTimeout(() => {
+                try {
+                    if (localStorage.getItem('ameerBubbleDismissed') !== 'true') {
+                        bubble.classList.add('show');
+                    }
+                } catch (e) {
+                    // If localStorage is not available, show bubble by default
+                    bubble.classList.add('show');
+                }
+            }, 3000);
+            
+            // Bubble click - navigate to Ameer page
+            bubbleBtn.addEventListener('click', () => {
+                window.location.href = 'ameer.html';
+            });
+            
+            // Dismiss bubble
+            bubbleClose.addEventListener('click', () => {
+                bubble.classList.remove('show');
+                try {
+                    localStorage.setItem('ameerBubbleDismissed', 'true');
+                } catch (e) {
+                    // Silent fail if localStorage is not available
+                }
+            });
+        })();
+    </script>
 </body>
+
 </html>
