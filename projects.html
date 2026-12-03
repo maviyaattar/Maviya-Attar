@@ -663,6 +663,12 @@ body {
           <button class="filter-btn" data-filter="automation">
             <i class="fa-solid fa-robot"></i> Automation
           </button>
+          <button class="filter-btn" data-filter="apps">
+            <i class="fa-solid fa-mobile-screen-button"></i> Apps
+          </button>
+          <button class="filter-btn" data-filter="game">
+            <i class="fa-solid fa-gamepad"></i> Game
+          </button>
           <button class="filter-btn" data-filter="hacking">
             <i class="fa-solid fa-shield-halved"></i> Hacking
           </button>
@@ -757,6 +763,12 @@ body {
       <button class="filter-option" data-filter="automation">
         <i class="fa-solid fa-robot"></i> Automation Tools
       </button>
+      <button class="filter-option" data-filter="apps">
+        <i class="fa-solid fa-mobile-screen-button"></i> Apps
+      </button>
+      <button class="filter-option" data-filter="game">
+        <i class="fa-solid fa-gamepad"></i> Games
+      </button>
       <button class="filter-option" data-filter="hacking">
         <i class="fa-solid fa-shield-halved"></i> Hacking & Security
       </button>
@@ -768,8 +780,8 @@ body {
     const PROJECTS_DATA = [
       {
         name: "Juz Amma",
-        image: "assets/img/static.jpg",
-        categories: ["static", "fullstack"],
+        image: "assets/img/projects/juz-amma.jpg",
+        categories: ["apps", "static"],
         stack: "Android, Offline Audio, Tafseer, Web",
         description: "A serene, 100% offline native Android Quran player, reader, and Ayah-by-Ayah Tafseer for Juz 30 (Surahs 78–114) featuring Mishary Rashid Alafasy recitation, Bismillah pre-roll, and Urdu, Hindi & English translations with zero ads.",
         liveLink: "https://juzammaweb.vercel.app",
@@ -778,8 +790,8 @@ body {
       },
       {
         name: "BlobbyPop",
-        image: "assets/img/hacking.jpg",
-        categories: ["hacking", "static"],
+        image: "assets/img/projects/blobbypop.jpg",
+        categories: ["game", "apps", "hacking"],
         stack: "Android APK, 60 FPS Physics, Encryption",
         description: "Casual 60 FPS physics-based numbered ball-merge puzzle game for Android paired with an invisible encrypted stealth privacy vault.",
         liveLink: "https://blobbypop.vercel.app",
@@ -787,7 +799,7 @@ body {
       },
       {
         name: "Automations (YT & Auto-Tube)",
-        image: "assets/img/automation.jpg",
+        image: "assets/img/projects/automations.jpg",
         categories: ["automation", "ai"],
         stack: "Python, FastAPI, n8n, API",
         description: "End-to-end AI and workflow automation systems including YouTube & Auto-Tube publishing pipelines, FastAPI webhook routers, and custom Python workflow bots.",
@@ -796,16 +808,16 @@ body {
       },
       {
         name: "Maviya Attar Portfolio",
-        image: "assets/img/about.jpg",
-        categories: ["fullstack"],
-        stack: "HTML, CSS, JavaScript, Node.js",
-        description: "Personal developer portfolio showcasing full-stack web applications, automation pipelines, and cybersecurity work.",
+        image: "assets/img/projects/portfolio.jpg",
+        categories: ["static"],
+        stack: "HTML, CSS, JavaScript",
+        description: "Personal developer portfolio showcasing web applications, automation pipelines, apps, games, and cybersecurity work.",
         liveLink: "https://maviyaattar.dev",
         sourceLink: "https://github.com/maviyaattar/Maviya-Attar"
       },
       {
         name: "Trendy Maal",
-        image: "assets/img/static.jpg",
+        image: "assets/img/projects/trendy-maal.jpg",
         categories: ["static"],
         stack: "HTML, CSS, JavaScript, Firebase",
         description: "A stylish product showcase website designed with a modern layout and responsive design. Focuses on clean UI, product cards, and visual hierarchy.",
@@ -814,16 +826,16 @@ body {
       },
       {
         name: "WebWale",
-        image: "assets/img/static.jpg",
+        image: "assets/img/projects/webwale.jpg",
         categories: ["static"],
         stack: "HTML, CSS, JavaScript",
         description: "A business-style static website focused on web services presentation, including service sections, clean layout, and responsive design suitable for agencies or freelancers.",
-        liveLink: "https://webwale-git-main-maviyaattars-projects.vercel.app",
+        liveLink: "https://webwale.vercel.app",
         sourceLink: "https://github.com/maviyaattar/WebWale"
       },
       {
         name: "Privacy Toolkit",
-        image: "assets/img/hacking.jpg",
+        image: "assets/img/projects/privacy-toolkit.jpg",
         categories: ["static", "hacking"],
         stack: "HTML, CSS, JavaScript",
         description: "A privacy-focused web tool that allows users to encode and decode secret messages into images or binary format for secure communication.",
@@ -832,7 +844,7 @@ body {
       },
       {
         name: "MAP-TECH 2k26 - College Event Registration System",
-        image: "assets/img/projects/map-tech.png",
+        image: "assets/img/projects/map-tech.jpg",
         categories: ["fullstack"],
         stack: "Node.js, Express, MongoDB, JavaScript",
         description: "A full-stack college event registration platform with backend database integration and dynamic registration handling.",
@@ -841,7 +853,7 @@ body {
       },
       {
         name: "Quiz Master - Full Stack Quiz Platform",
-        image: "assets/img/projects/quiz-master.png",
+        image: "assets/img/projects/quiz-master.jpg",
         categories: ["fullstack"],
         stack: "Node.js, Express, MongoDB, JavaScript",
         description: "A dynamic full-stack quiz application with question management, interactive UI, and backend database integration.",
@@ -850,7 +862,7 @@ body {
       },
       {
         name: "Gift hamper showcase",
-        image: "assets/img/static.jpg",
+        image: "assets/img/projects/gift-hamper.jpg",
         categories: ["static"],
         stack: "HTML5, CSS, JS",
         description: "A responsive love-themed gift hamper showcase website featuring modern UI design, interactive elements, and an engaging user experience.",
@@ -859,7 +871,7 @@ body {
       },
       {
         name: "Meownest",
-        image: "assets/img/fullstack.jpg",
+        image: "assets/img/projects/meownest.jpg",
         categories: ["fullstack"],
         stack: "HTML5, CSS3, JavaScript, Node.js, MongoDB",
         description: "A full-stack cat adoption platform that allows users to explore cat profiles, view detailed information, and submit adoption requests through a responsive and interactive interface.",
