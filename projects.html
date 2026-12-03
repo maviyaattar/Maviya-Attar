@@ -765,9 +765,110 @@ body {
 
   <!--=============== JAVASCRIPT ===============-->
   <script>
-    const API = "https://portfolio-backend-api-8me4.onrender.com/projects";
+    const PROJECTS_DATA = [
+      {
+        name: "Juz Amma",
+        image: "assets/img/static.jpg",
+        categories: ["static", "fullstack"],
+        stack: "Android, Offline Audio, Tafseer, Web",
+        description: "A serene, 100% offline native Android Quran player, reader, and Ayah-by-Ayah Tafseer for Juz 30 (Surahs 78–114) featuring Mishary Rashid Alafasy recitation, Bismillah pre-roll, and Urdu, Hindi & English translations with zero ads.",
+        liveLink: "https://juzammaweb.vercel.app",
+        sourceLink: "https://github.com/maviyaattar",
+        featured: true
+      },
+      {
+        name: "BlobbyPop",
+        image: "assets/img/hacking.jpg",
+        categories: ["hacking", "static"],
+        stack: "Android APK, 60 FPS Physics, Encryption",
+        description: "Casual 60 FPS physics-based numbered ball-merge puzzle game for Android paired with an invisible encrypted stealth privacy vault.",
+        liveLink: "https://blobbypop.vercel.app",
+        sourceLink: "https://github.com/maviyaattar"
+      },
+      {
+        name: "Automations (YT & Auto-Tube)",
+        image: "assets/img/automation.jpg",
+        categories: ["automation", "ai"],
+        stack: "Python, FastAPI, n8n, API",
+        description: "End-to-end AI and workflow automation systems including YouTube & Auto-Tube publishing pipelines, FastAPI webhook routers, and custom Python workflow bots.",
+        liveLink: "https://ytautomation-azure.vercel.app",
+        sourceLink: "https://github.com/maviyaattar"
+      },
+      {
+        name: "Maviya Attar Portfolio",
+        image: "assets/img/about.jpg",
+        categories: ["fullstack"],
+        stack: "HTML, CSS, JavaScript, Node.js",
+        description: "Personal developer portfolio showcasing full-stack web applications, automation pipelines, and cybersecurity work.",
+        liveLink: "https://maviyaattar.dev",
+        sourceLink: "https://github.com/maviyaattar/Maviya-Attar"
+      },
+      {
+        name: "Trendy Maal",
+        image: "assets/img/static.jpg",
+        categories: ["static"],
+        stack: "HTML, CSS, JavaScript, Firebase",
+        description: "A stylish product showcase website designed with a modern layout and responsive design. Focuses on clean UI, product cards, and visual hierarchy.",
+        liveLink: "https://trendy-maal-git-main-maviyaattars-projects.vercel.app",
+        sourceLink: "https://github.com/maviyaattar/Trendy_maal"
+      },
+      {
+        name: "WebWale",
+        image: "assets/img/static.jpg",
+        categories: ["static"],
+        stack: "HTML, CSS, JavaScript",
+        description: "A business-style static website focused on web services presentation, including service sections, clean layout, and responsive design suitable for agencies or freelancers.",
+        liveLink: "https://webwale-git-main-maviyaattars-projects.vercel.app",
+        sourceLink: "https://github.com/maviyaattar/WebWale"
+      },
+      {
+        name: "Privacy Toolkit",
+        image: "assets/img/hacking.jpg",
+        categories: ["static", "hacking"],
+        stack: "HTML, CSS, JavaScript",
+        description: "A privacy-focused web tool that allows users to encode and decode secret messages into images or binary format for secure communication.",
+        liveLink: "https://privacy-toolkit-maviyaattars-projects.vercel.app",
+        sourceLink: "https://github.com/maviyaattar/Privacy-Toolkit"
+      },
+      {
+        name: "MAP-TECH 2k26 - College Event Registration System",
+        image: "assets/img/projects/map-tech.png",
+        categories: ["fullstack"],
+        stack: "Node.js, Express, MongoDB, JavaScript",
+        description: "A full-stack college event registration platform with backend database integration and dynamic registration handling.",
+        liveLink: "https://map-tech-2k26.vercel.app",
+        sourceLink: "https://github.com/maviyaattar/MAP-TECH-2k26"
+      },
+      {
+        name: "Quiz Master - Full Stack Quiz Platform",
+        image: "assets/img/projects/quiz-master.png",
+        categories: ["fullstack"],
+        stack: "Node.js, Express, MongoDB, JavaScript",
+        description: "A dynamic full-stack quiz application with question management, interactive UI, and backend database integration.",
+        liveLink: "https://quiz-master-six-olive.vercel.app/",
+        sourceLink: "https://github.com/maviyaattar/Quiz-Master"
+      },
+      {
+        name: "Gift hamper showcase",
+        image: "assets/img/static.jpg",
+        categories: ["static"],
+        stack: "HTML5, CSS, JS",
+        description: "A responsive love-themed gift hamper showcase website featuring modern UI design, interactive elements, and an engaging user experience.",
+        liveLink: "https://gift-hamper-ten.vercel.app/",
+        sourceLink: "https://github.com/maviyaattar/Gift_hamper"
+      },
+      {
+        name: "Meownest",
+        image: "assets/img/fullstack.jpg",
+        categories: ["fullstack"],
+        stack: "HTML5, CSS3, JavaScript, Node.js, MongoDB",
+        description: "A full-stack cat adoption platform that allows users to explore cat profiles, view detailed information, and submit adoption requests through a responsive and interactive interface.",
+        liveLink: "https://meownest.vercel.app",
+        sourceLink: "https://github.com/maviyaattar/Meownest"
+      }
+    ];
     
-    let allProjects = [];
+    let allProjects = PROJECTS_DATA;
     let currentCategory = "all";
     
     const projectsGrid = document.getElementById("projectsGrid");
@@ -832,30 +933,10 @@ body {
       document.body.style.overflow = "";
     }
     
-    // Load projects
-    fetch(API)
-      .then(res => {
-        if (!res.ok) throw new Error("Failed to fetch projects");
-        return res.json();
-      })
-      .then(data => {
-        allProjects = data;
-        setTimeout(() => {
-          skeletonLoader.style.display = "none";
-          projectsGrid.style.display = "grid";
-          renderProjects();
-        }, 800);
-      })
-      .catch(err => {
-        console.error(err);
-        skeletonLoader.style.display = "none";
-        emptyState.style.display = "block";
-        emptyState.innerHTML = `
-          <i class="fa-solid fa-triangle-exclamation"></i>
-          <h3>Failed to load projects</h3>
-          <p>Please try again later</p>
-        `;
-      });
+    // Load static projects immediately (zero backend latency)
+    skeletonLoader.style.display = "none";
+    projectsGrid.style.display = "grid";
+    renderProjects();
     
     // Category filter - Desktop
     filterBtns.forEach(btn => {
@@ -943,7 +1024,7 @@ body {
         card.innerHTML = `
           <div class="project-image ${project.image ? '' : 'placeholder'}">
             ${project.image 
-              ? `<img src="${project.image}" alt="${project.name}" loading="lazy">` 
+              ? `<img src="${project.image}" alt="${project.name}" ${index < 3 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">` 
               : `<i class="fa-solid fa-code"></i>`
             }
           </div>

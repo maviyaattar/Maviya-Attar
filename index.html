@@ -225,12 +225,6 @@
                     </li>
 
                     <li class="nav__item">
-                        <a href="ameer.html" class="nav__link" title="AI Agent">
-                            <i class='bx bx-bot'></i>
-                        </a>
-                    </li>
-
-                    <li class="nav__item">
                         <a href="#contact" class="nav__link">
                             <i class='bx bx-message-square-dots'></i>
                         </a>
@@ -764,7 +758,7 @@
 
             <div class="work__container container grid">
                 <div class="work__card mix web">
-                    <img src="assets/img/static.jpg" alt="" class="work__img">
+                    <img src="assets/img/static.jpg" alt="Static websites" class="work__img" loading="lazy" decoding="async">
 
                     <h3 class="work__title">Static websites</h3>
 
@@ -774,7 +768,7 @@
                 </div>
 
                 <div class="work__card mix movil">
-                    <img src="assets/img/ai.jpg" alt="" class="work__img">
+                    <img src="assets/img/ai.jpg" alt="AI development" class="work__img" loading="lazy" decoding="async">
 
                     <h3 class="work__title">Ai</h3>
 
@@ -784,7 +778,7 @@
                 </div>
 
                 <div class="work__card mix design">
-                    <img src="assets/img/hacking.jpg" alt="" class="work__img">
+                    <img src="assets/img/hacking.jpg" alt="Hacking and security" class="work__img" loading="lazy" decoding="async">
 
                     <h3 class="work__title">Hacking </h3>
 
@@ -795,7 +789,7 @@
                 </div>
 
                 <div class="work__card mix web">
-                    <img src="assets/img/fullstack.jpg" alt="" class="work__img">
+                    <img src="assets/img/fullstack.jpg" alt="Fullstack websites" class="work__img" loading="lazy" decoding="async">
 
                     <h3 class="work__title">fullstack websites</h3>
 
@@ -805,7 +799,7 @@
                 </div>
 
                 <div class="work__card mix movil">
-                    <img src="assets/img/automation.jpg" alt="" class="work__img">
+                    <img src="assets/img/automation.jpg" alt="Automation" class="work__img" loading="lazy" decoding="async">
 
                     <h3 class="work__title">Automation</h3>
 
@@ -864,71 +858,9 @@
                 </div>
             </div>
         </div>
-
-        <div class="contact__content">
-            <h3 class="contact__title contact__title-form">Write Me your Message</h3>
-
-            <form class="contact__form" id="contactForm">
-    <div class="skeleton-loader" id="contactSkeleton" style="display: none;">
-        <div class="skeleton-item"></div>
-        <div class="skeleton-item"></div>
-        <div class="skeleton-item skeleton-item-large"></div>
     </div>
-    
-    <div id="contactFormFields">
-    <div class="contact__form-div">
-        <label class="contact__form-tag">Name</label>
-        <input type="text" placeholder="Enter your name"
-            class="contact__form-input"
-            id="contactName"
-            required>
-    </div>
-
-    <div class="contact__form-div">
-        <label class="contact__form-tag">Mail</label>
-        <input type="email" placeholder="Enter your email"
-            class="contact__form-input"
-            id="contactEmail"
-            required>
-    </div>
-
-    <div class="contact__form-div contact__form-area">
-        <label class="contact__form-tag">Message</label>
-        <textarea cols="30" rows="10" placeholder="Write your message"
-            class="contact__form-input"
-            id="contactMessage"
-            required></textarea>
-    </div>
-
-    <button class="button" id="contactBtn">
-        <i class="fa-solid fa-paper-plane"></i>
-        Send Message
-    </button>
-    </div>
-</form>
-        </div>
 </section>
 </main>
-
-
-<div id="contactAlert"
-     style="
-        position:fixed;
-        bottom:25px;
-        right:25px;
-        background:hsl(250,66%,75%);
-        color:#000;
-        padding:14px 22px;
-        border-radius:30px;
-        font-weight:600;
-        box-shadow:0 10px 30px rgba(0,0,0,.25);
-        transform:translateY(20px);
-        opacity:0;
-        pointer-events:none;
-        transition:.4s;
-        z-index:9999;
-     ">
-</div>
 
 <!--=============== FOOTER ===============-->
 <footer class="footer">
@@ -995,121 +927,8 @@ window.addEventListener('load', function() {
         }, 800);
     }, 1500);
 });
-
-// Contact Form with Skeleton Loader
-(function(){
-  const API = "https://portfolio-backend-api-8me4.onrender.com/contacts";
-
-  const form = document.getElementById("contactForm");
-  const btn  = document.getElementById("contactBtn");
-  const alertBox = document.getElementById("contactAlert");
-  const skeleton = document.getElementById("contactSkeleton");
-  const formFields = document.getElementById("contactFormFields");
-
-  function showAlert(msg, error=false){
-    alertBox.innerText = msg;
-    alertBox.style.background = error ? "#ff6b6b" : "hsl(250,66%,75%)";
-    alertBox.style.color = error ? "#fff" : "#000";
-    alertBox.style.opacity = "1";
-    alertBox.style.transform = "translateY(0)";
-
-    setTimeout(()=>{
-      alertBox.style.opacity = "0";
-      alertBox.style.transform = "translateY(20px)";
-    }, 3000);
-  }
-
-  form.addEventListener("submit", async function(e){
-    e.preventDefault();
-
-    btn.innerText = "Sending...";
-    btn.disabled = true;
-
-    const payload = {
-      name: document.getElementById("contactName").value.trim(),
-      email: document.getElementById("contactEmail").value.trim(),
-      message: document.getElementById("contactMessage").value.trim()
-    };
-
-    try{
-      const res = await fetch(API,{
-        method: "POST",
-        headers: { "Content-Type":"application/json" },
-        body: JSON.stringify(payload)
-      });
-
-      const data = await res.json().catch(() => ({}));
-
-      if(!res.ok){
-        throw new Error(data.error || "Failed to send message");
-      }
-
-      showAlert("Message sent successfully ✅");
-      form.reset();
-
-    }catch(err){
-      console.error(err);
-      showAlert("❌ " + err.message, true);
-    }
-
-    // Safely restore button content
-    btn.textContent = '';
-    const icon = document.createElement('i');
-    icon.className = 'fa-solid fa-paper-plane';
-    btn.appendChild(icon);
-    btn.appendChild(document.createTextNode(' Send Message'));
-    btn.disabled = false;
-  });
-})();
 </script>
     <script src="assets/js/main.js"></script>
-
-    <!--=============== AMEER AI BUBBLE ===============-->
-    <div class="ameer__bubble" id="ameerBubble">
-        <button class="ameer__bubble-btn" id="ameerBubbleBtn" title="Chat with Ameer AI">
-            <i class='bx bxs-bot'></i>
-        </button>
-        <button class="ameer__bubble-close" id="ameerBubbleClose" title="Dismiss">
-            <i class='bx bx-x'></i>
-        </button>
-    </div>
-
-    <script>
-        // Ameer AI Agent Functionality - Floating Bubble
-        (function() {
-            // Floating bubble functionality
-            const bubble = document.getElementById('ameerBubble');
-            const bubbleBtn = document.getElementById('ameerBubbleBtn');
-            const bubbleClose = document.getElementById('ameerBubbleClose');
-            
-            // Show bubble after 3 seconds
-            setTimeout(() => {
-                try {
-                    if (localStorage.getItem('ameerBubbleDismissed') !== 'true') {
-                        bubble.classList.add('show');
-                    }
-                } catch (e) {
-                    // If localStorage is not available, show bubble by default
-                    bubble.classList.add('show');
-                }
-            }, 3000);
-            
-            // Bubble click - navigate to Ameer page
-            bubbleBtn.addEventListener('click', () => {
-                window.location.href = 'ameer.html';
-            });
-            
-            // Dismiss bubble
-            bubbleClose.addEventListener('click', () => {
-                bubble.classList.remove('show');
-                try {
-                    localStorage.setItem('ameerBubbleDismissed', 'true');
-                } catch (e) {
-                    // Silent fail if localStorage is not available
-                }
-            });
-        })();
-    </script>
 </body>
 
 </html>
